@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "car-model-api",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 8080,
+      "cwd": "/Users/kv2025/project/car-model/api"
+    },
+    {
+      "name": "vite-cms",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 8085,
+      "cwd": "/Users/kv2025/project/car-model/cms"
+    },
+    {
+      "name": "smart-museum-demo",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173,
+      "cwd": "/Users/kv2025/project/car-model/web"
+    },
+    {
+      "name": "nontrad-scaffolding",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 8090,
+      "cwd": "/Users/kv2025/project/kapai/nontrad/scaffolding"
+    }
+  ]
+}
